@@ -1,0 +1,12 @@
+header a{color:inherit;text-underline-offset:.2em}
+.task{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:clamp(1rem,4vw,2.4rem)}
+figure{margin:0}
+figure img{display:block;width:100%;max-width:15rem;aspect-ratio:1;object-fit:contain;background:#fff9f0;border:1px solid var(--border)}
+figcaption{margin-top:.4rem;font-size:.88rem}
+form label{display:block;margin-bottom:.3rem}
+input{max-width:100%;font:inherit;padding:.45rem;border:1px solid var(--border);border-radius:.2rem;margin-bottom:.35rem}
+button:disabled{opacity:.55;cursor:default}
+#results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem}
+#results button{display:flex;align-items:center;text-align:left;gap:.55rem;border-color:var(--border)}
+#results img{width:3.2rem;height:3.2rem;object-fit:contain;flex:none}
+@media(max-width:620px){.task{grid-template-columns:1fr}figure img{max-width:11rem}}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Этикетка — проверка поиска покупателем</title>
+  <link rel="stylesheet" href="pilot/pilot.css">
+  <link rel="stylesheet" href="customer.css">
+</head>
+<body>
+<header><strong>Этикетка</strong><a href="./">К демо</a></header>
+<main>
+  <section id="intro">
+    <h1>Найдите товар по этикетке</h1>
+    <p>В восьми коротких заданиях найдите именно тот товар, который показан на снимке. В части заданий снимок можно отправить в поиск, в остальных — ввести запрос по надписи на этикетке. Иногда товара в каталоге нет.</p>
+    <p>Понадобится около 3–5 минут. По окончании скачайте CSV и отправьте его организатору. В файле будут только ответы и время, без имени, запросов и контактов.</p>
+    <button id="start" type="button" class="primary">Начать 8 заданий</button>
+    <p id="startup-status" role="status"></p>
+  </section>
+  <section id="trial" hidden>
+    <p id="progress"></p>
+    <h1 id="mode" tabindex="-1"></h1>
+    <div class="task">
+      <figure><img id="photo" alt="Этикетка товара для текущего задания"><figcaption>Снимок искомого товара</figcaption></figure>
+      <div>
+        <button id="photo-search" type="button" class="primary">Найти по этому фото</button>
+        <form id="text-search">
+          <label for="query">Введите надпись или её часть</label>
+          <input id="query" type="search" required autocomplete="off" spellcheck="false">
+          <button type="submit" class="primary">Найти</button>
+        </form>
+        <p id="status" role="status">Начните поиск, чтобы увидеть карточки.</p>
+        <div id="results"></div>
+        <div class="actions">
+          <button id="absent" type="button" disabled>Товара нет в каталоге</button>
+          <button id="skip" type="button">Не удалось найти</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="finish" hidden>
+    <h1 tabindex="-1">Задания завершены</h1>
+    <p>Скачайте CSV и отправьте его организатору проверки.</p>
+    <a id="download" class="primary">Скачать результаты</a>
+  </section>
+</main>
+<script type="module" src="customer.js"></script>
+</body>
+</html>
