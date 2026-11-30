@@ -1,5 +1,5 @@
 const prefix = 'etiketka-app-';
-const version = `${prefix}1`;
+const version = `${prefix}2`;
 const files = [
   './', './index.html', './style.css', './app.js', './dataset.js', './search.js',
   './pwa.js', './manifest.webmanifest', './assets/app-192.png', './assets/app-512.png',

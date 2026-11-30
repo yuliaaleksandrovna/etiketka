@@ -71,6 +71,13 @@ byId('camera').addEventListener('change', searchPickedFile);
 byId('text-form').addEventListener('submit', event => {
   event.preventDefault();
   request++;
+  preview.hidden = true;
+  preview.removeAttribute('src');
+  byId('placeholder').hidden = false;
+  if (previousFile) {
+    URL.revokeObjectURL(previousFile);
+    previousFile = undefined;
+  }
   const query = byId('term').value.trim();
   const products = textSearch(query);
   status.textContent = products.length ? `Найдено карточек: ${products.length}` :
