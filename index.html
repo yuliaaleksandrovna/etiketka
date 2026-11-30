@@ -2,20 +2,31 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17473a">
 <title>Этикетка — поиск по фото</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/app-192.png">
 <link rel="stylesheet" href="style.css">
 <header><strong>Этикетка<span>.</span></strong><a href="benchmark.html">Проверка качества ↗</a></header>
 <main>
   <section class="intro">
     <h1>Найдите товар<br>по этикетке</h1>
     <p>Загрузите снимок этикетки или выберите пример. Можно также найти карточку по названию.</p>
+    <button id="install-app" type="button" hidden>Установить «Этикетку»</button>
+    <details id="install-guide"><summary>Как добавить на главный экран</summary>
+      <p>На iPhone откройте страницу в Safari и выберите «Поделиться» → «На экран “Домой”». На Android откройте меню браузера и выберите установку приложения.</p>
+    </details>
+    <p id="connection" role="status" hidden>Без интернета. Поиск в демонстрационном каталоге доступен.</p>
     <p><a href="qwen.html">Поиск с Qwen</a> · <a href="pilot/">Пилот списка карточек</a> · <a href="customer.html">Проверка поиска покупателем</a></p>
   </section>
   <div class="workspace">
     <section class="query" aria-labelledby="query-heading">
       <h2 id="query-heading">Поиск по фото</h2>
       <div class="preview"><img id="preview" alt="" hidden><p id="placeholder">Выберите изображение этикетки</p></div>
-      <label class="upload">Загрузить фото<input id="file" type="file" accept="image/*"></label>
+      <div class="upload-options">
+        <label class="upload">Загрузить фото<input id="file" type="file" accept="image/*"></label>
+        <label class="upload camera">Снять этикетку<input id="camera" type="file" accept="image/*" capture="environment"></label>
+      </div>
       <div class="examples" id="examples"></div>
       <form id="text-form">
         <label for="term">Поиск по названию</label>
@@ -31,4 +42,5 @@
   <section class="catalog"><h2>Демонстрационный каталог</h2><p>Все названия и этикетки вымышлены.</p><div id="catalog"></div></section>
 </main>
 <script type="module" src="app.js"></script>
+<script type="module" src="pwa.js"></script>
 </html>

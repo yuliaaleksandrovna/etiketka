@@ -19,7 +19,13 @@ p{max-width:68ch}
 .preview p{margin:0;padding:.75rem}
 button,.upload{font:inherit;cursor:pointer;border:1px solid var(--green);color:#fff;background:var(--green);padding:.4rem .75rem;border-radius:.25rem}
 .upload{position:relative;display:inline-block}
+.upload-options{display:flex;flex-wrap:wrap;gap:.45rem}
+.camera{display:none;background:transparent;color:var(--green)}
+@media(pointer:coarse){.camera{display:inline-block}}
 .upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.intro details,.intro button{margin-bottom:.75rem}
+.intro summary{cursor:pointer;color:var(--green)}
+#connection{padding:.5rem .75rem;border-left:3px solid var(--green)}
 .upload:focus-within,:focus-visible{outline:3px solid #b15b41;outline-offset:3px}
 .examples{display:flex;flex-wrap:wrap;gap:.35rem;margin:.7rem 0 1.3rem}
 .examples button{background:transparent;color:var(--green);font-size:.83rem}

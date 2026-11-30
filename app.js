@@ -57,14 +57,16 @@ for (const [label, sample] of [
   byId('examples').append(button);
 }
 
-byId('file').addEventListener('change', event => {
+function searchPickedFile(event) {
   const file = event.target.files[0];
   if (!file) return;
   if (previousFile) URL.revokeObjectURL(previousFile);
   previousFile = URL.createObjectURL(file);
   recognize(previousFile);
   event.target.value = '';
-});
+}
+byId('file').addEventListener('change', searchPickedFile);
+byId('camera').addEventListener('change', searchPickedFile);
 
 byId('text-form').addEventListener('submit', event => {
   event.preventDefault();
