@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Этикетка — пилот списка карточек</title>
+<link rel="stylesheet" href="pilot.css">
+</head>
+<body>
+<header><strong>Этикетка</strong><span>Проверка интерфейса</span></header>
+<main>
+<section id="intro">
+  <h1>Выбор карточки</h1>
+  <p>Найдите товар с указанным кодом. Если его нет даже после просмотра всех пяти карточек, отметьте это.</p>
+  <p>В 12 заданиях мы воспроизводим сохранённый порядок результатов Qwen. Коды условные, модель во время теста не запускается. Результаты можно выгрузить в CSV, они остаются в этой вкладке.</p>
+  <button id="start" type="button" class="primary">Начать задания</button>
+</section>
+<section id="trial" hidden>
+  <p id="progress"></p>
+  <h1 id="target" tabindex="-1"></h1>
+  <div id="cards" aria-label="Карточки товаров"></div>
+  <div class="actions">
+    <button id="more" type="button">Показать ещё две</button>
+    <button id="absent" type="button" hidden>Товара нет в списке</button>
+  </div>
+  <p id="status" role="status"></p>
+</section>
+<section id="finish" hidden>
+  <h1 tabindex="-1">Задания выполнены</h1>
+  <div class="table-wrap">
+    <table>
+      <caption>Результаты этой сессии</caption>
+      <thead><tr><th scope="col">Режим</th><th scope="col">Верные ответы</th><th scope="col">Медиана времени верных ответов</th><th scope="col">Раскрытия</th></tr></thead>
+      <tbody id="metrics"></tbody>
+    </table>
+  </div>
+  <p>Скачайте запись попыток и передайте её организатору проверки.</p>
+  <a id="download" class="primary" download="etiketka-pilot.csv">Скачать CSV</a>
+</section>
+</main>
+<script defer src="cases.js"></script>
+<script defer src="pilot.js"></script>
+</body>
+</html>

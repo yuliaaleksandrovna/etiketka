@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка качества — Этикетка</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>Этикетка<span>.</span></strong><a href="./">← К поиску</a></header>
+<main>
+<h1>Проверка качества</h1>
+<p>Шесть вымышленных товаров. Для каждого эталона сгенерированы четыре варианта снимка с изменением яркости, поворотом, обрезкой или перекрытием. Добавлены четыре однотонных изображения и шесть других этикеток в цветах каталога.</p>
+<p>Текстовые запросы заданы вручную. Режимы показывают поведение на этих примерах. Время поиска пользователем и качество на реальных фото пока не измерялись.</p>
+<p id="summary" role="status">Выполняется проверка…</p>
+<div class="table-wrap"><table><thead><tr><th>Изображение</th><th>Ожидаемый товар</th><th>По фото</th><th>Запрос</th><th>По тексту</th></tr></thead><tbody id="rows"></tbody></table></div>
+</main>
+<script type="module" src="benchmark.js"></script>
+</html>

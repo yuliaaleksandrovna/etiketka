@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Этикетка — поиск с Qwen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>Этикетка<span>.</span></strong><a href="./">← К демо</a></header>
+<main>
+  <section class="intro">
+    <h1>Поиск с Qwen</h1>
+    <p>Фото отправится на подключённый сервер модели после нажатия «Найти». Для проверки используйте снимок одной этикетки.</p>
+  </section>
+  <div class="workspace">
+    <form class="query" id="qwen-form">
+      <h2>Снимок этикетки</h2>
+      <p><label for="qwen-file">Изображение до 9 МБ</label></p>
+      <input id="qwen-file" name="image" type="file" accept="image/jpeg,image/png,image/webp" required>
+      <p><button id="submit" type="submit" disabled>Найти</button></p>
+    </form>
+    <section class="result" aria-labelledby="qwen-result-heading">
+      <h2 id="qwen-result-heading">Результат поиска</h2>
+      <p id="status" role="status">Проверяю подключение Qwen…</p>
+      <div id="results"></div>
+      <button id="more" type="button" hidden>Показать ещё две</button>
+    </section>
+  </div>
+</main>
+<script type="module" src="qwen.js"></script>
+</body>
+</html>

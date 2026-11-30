@@ -1,0 +1,38 @@
+:root{color:#202722;background:#f5f2e8;font:16px/1.55 system-ui,sans-serif;--green:#17473a;--line:#d5d6c7}
+*{box-sizing:border-box}
+body{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.9rem max(1rem,calc((100% - 68rem)/2))}
+header strong{font:700 1.7rem Georgia,serif;color:var(--green)}
+header span{color:#a44232}
+a{color:var(--green);text-underline-offset:.24em}
+main{max-width:70rem;margin:auto;padding:3rem 1rem}
+h1,h2,h3,p{margin-top:0}
+h1{font:500 clamp(2.65rem,7vw,5.75rem)/.95 Georgia,serif;letter-spacing:-.045em;margin-bottom:1.35rem;color:var(--green)}
+h2{font:500 1.7rem Georgia,serif}
+p{max-width:68ch}
+.intro{margin-bottom:2rem}
+.workspace{display:grid;grid-template-columns:1.05fr 1fr;border:1px solid var(--line);background:#fdfbf3}
+.query,.result{padding:clamp(1rem,3vw,2rem);min-width:0}
+.result{border-left:1px solid var(--line);background:#ecefdf}
+.preview{display:grid;place-items:center;min-height:185px;background:#e9ebdc;border:1px dashed #7b907b;margin-bottom:1rem;text-align:center}
+.preview img{width:100%;height:185px;object-fit:contain}
+.preview p{margin:0;padding:.75rem}
+button,.upload{font:inherit;cursor:pointer;border:1px solid var(--green);color:#fff;background:var(--green);padding:.4rem .75rem;border-radius:.25rem}
+.upload{position:relative;display:inline-block}
+.upload input{position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+.upload:focus-within,:focus-visible{outline:3px solid #b15b41;outline-offset:3px}
+.examples{display:flex;flex-wrap:wrap;gap:.35rem;margin:.7rem 0 1.3rem}
+.examples button{background:transparent;color:var(--green);font-size:.83rem}
+form div{display:flex;gap:.5rem;margin-top:.3rem}
+input[type=search]{width:100%;min-width:0;font:inherit;padding:.5rem;border:1px solid #73887b;border-radius:.25rem}
+article img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#faf7ed}
+article h3{margin:.55rem 0 .1rem;font-size:1rem}
+article p{margin:0;font-size:.86rem}
+#results,#catalog{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}
+#results article{max-width:13rem}
+.catalog{margin-top:2.6rem}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left}
+td,th{padding:.4rem .5rem;border-bottom:1px solid var(--line)}
+td img{width:54px;display:block}
+@media(max-width:620px){main{padding-top:2rem}.workspace{grid-template-columns:1fr}.result{border-left:0;border-top:1px solid var(--line)}}
